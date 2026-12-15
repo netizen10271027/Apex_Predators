@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apex Predators</title>
+  <link rel="icon" href="wolf.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="mode-banner" class="banner" hidden></div>
+
+  <!-- ورود / ثبت‌نام -->
+  <section id="auth" class="auth">
+    <div class="auth-hero">
+      <img src="wolf.svg" alt="گرگ Apex Predators">
+    </div>
+    <div class="auth-card">
+      <h1>Apex Predators</h1>
+      <p class="auth-sub">پیام‌رسان خصوصی گروه</p>
+
+      <div class="tabs">
+        <button type="button" id="tab-login" class="on">ورود</button>
+        <button type="button" id="tab-signup">ثبت‌نام</button>
+      </div>
+
+      <label for="f-user">نام کاربری (انگلیسی)</label>
+      <input id="f-user" dir="ltr" autocapitalize="none" autocomplete="username">
+
+      <div id="row-name" hidden>
+        <label for="f-name">نام نمایشی</label>
+        <input id="f-name">
+      </div>
+
+      <label for="f-pass">رمز عبور</label>
+      <input id="f-pass" type="password" dir="ltr" autocomplete="current-password">
+
+      <div id="row-code" hidden>
+        <label for="f-code">کد دعوت گروه</label>
+        <input id="f-code" dir="ltr" autocapitalize="characters">
+      </div>
+
+      <div id="auth-err" class="err" role="alert"></div>
+      <button type="button" id="auth-btn" class="primary">ورود</button>
+    </div>
+  </section>
+
+  <!-- برنامه -->
+  <div id="app" class="app" hidden>
+    <aside class="side">
+      <div class="side-head">
+        <img src="wolf.svg" alt="" class="logo">
+        <div class="brand">Apex Predators</div>
+        <button type="button" id="btn-new" class="icon-btn" title="گروه جدید" aria-label="گروه جدید">+</button>
+      </div>
+      <div class="search"><input id="search" placeholder="جستجوی گروه یا عضو"></div>
+      <div id="list" class="list"></div>
+      <div class="me">
+        <div id="me-av" class="avatar"></div>
+        <div class="me-info">
+          <div id="me-name" class="me-name"></div>
+          <div id="me-user" class="me-user"></div>
+        </div>
+        <button type="button" id="btn-logout" class="text-btn">خروج</button>
+      </div>
+    </aside>
+
+    <main class="chat">
+      <div id="welcome" class="welcome">
+        <img src="wolf.svg" alt="">
+        <h2>یک گفتگو انتخاب کن</h2>
+        <p>از ستون کناری با یکی از اعضا پیام خصوصی شروع کن، یا با دکمه‌ی + یک گروه بساز.</p>
+      </div>
+
+      <div id="chat-view" class="chat-view" hidden>
+        <header class="chat-head">
+          <button type="button" id="btn-back" class="back" aria-label="بازگشت">›</button>
+          <div id="ch-av" class="avatar"></div>
+          <div class="chat-title">
+            <div id="ch-title"></div>
+            <small id="ch-sub"></small>
+          </div>
+          <button type="button" id="btn-members" class="text-btn">اعضا</button>
+        </header>
+        <div id="msgs" class="msgs"></div>
+        <div class="composer">
+          <textarea id="input" rows="1" placeholder="پیام بنویس…"></textarea>
+          <button type="button" id="btn-send" class="send" disabled>ارسال</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- مودال‌ها -->
+  <div id="overlay" class="overlay" hidden>
+    <div id="modal" class="modal"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

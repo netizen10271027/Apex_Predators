@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 420">
+  <defs>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#EDE0FF" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#A78BFA" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9F7AEA"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+    <g id="half">
+      <path d="M200 118 L150 104 L118 26 L82 142 L36 194 L72 218 L42 270 L98 280 L122 326 L166 336 L200 398 Z" fill="url(#fur)"/>
+      <path d="M120 58 L108 122 L142 112 Z" fill="#2E1065"/>
+      <path d="M72 218 L120 232 L165 262 L200 248 L200 398 L166 336 L122 326 L98 280 Z" fill="#CDBBFB"/>
+      <path d="M200 130 L150 150 L122 186 L160 176 L200 168 Z" fill="#2E1065" opacity=".65"/>
+      <path d="M200 240 L170 268 L158 308 L200 336 Z" fill="#F1EBFF"/>
+      <path d="M122 190 Q152 172 180 196 Q150 211 122 190 Z" fill="#F5D0FE"/>
+      <path d="M152 183 L166 193 L152 201 Z" fill="#1E0A3C"/>
+    </g>
+  </defs>
+  <circle cx="200" cy="175" r="195" fill="url(#moon)"/>
+  <use href="#half" xlink:href="#half"/>
+  <use href="#half" xlink:href="#half" transform="translate(400 0) scale(-1 1)"/>
+  <path d="M178 304 Q200 292 222 304 Q216 328 200 336 Q184 328 178 304Z" fill="#1E0A3C"/>
+  <path d="M200 336 L200 358 M200 358 Q178 372 158 352 M200 358 Q222 372 242 352" stroke="#2E1065" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
